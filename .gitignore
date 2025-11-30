@@ -1,0 +1,76 @@
+# Bu dosya, Unity projeleri için Git tarafından takip edilmemesi gereken dosyaları listeler.
+
+# =========================================================
+# Unity Dizinleri ve Geçici Dosyalar (Kesinlikle Hariç Tutulmalı)
+# =========================================================
+# Unity'nin oluşturduğu ve derlemeler için kullanılan büyük, geçici klasörler.
+# Bunlar her makinede yeniden oluşturulabilir ve sürüm kontrolüne dahil edilmemelidir.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/UserSettings/
+
+# =========================================================
+# Proje Ayarları ve Çözüm Dosyaları
+# =========================================================
+# IDE (Visual Studio, Rider) tarafından oluşturulan geçici dosyalar ve klasörler
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# =========================================================
+# Platforma Özgü Dosyalar
+# =========================================================
+# Mac OS'e özel gizli dosyalar
+.DS_Store
+# Xcode (iOS/macOS derlemeleri)
+*.xcodeproj
+*.xcworkspace
+
+# Android derleme çıktıları
+*.apk
+*.aab
+*.unitypackage
+
+# =========================================================
+# Diğer Geçici ve Önemsiz Dosyalar
+# =========================================================
+# Unity IAP'ye ait dosyalar
+/Assets/Plugins/UnityPurchasing/Bin/
+
+# Meta dosyalarının yedekleri
+*.meta.orig
+
+# Harici araçların oluşturduğu dosyalar (örneğin DotPeek)
+/ExportedObj/
+
+# =========================================================
+# Large File Storage (LFS) İle Yönetilen Asset Türleri
+# =========================================================
+# Bu uzantıları buraya eklemek ZORUNLU DEĞİLDİR. 
+# Ancak, bu dosyaların GitHub'a yüklenmesini Garanti ederken, 
+# büyük boyutlarının Git LFS tarafından yönetilmesini sağlar.
+# Eğer Git LFS kullanıyorsanız bu dosyalar zaten .gitattributes tarafından yönetilir.
+
+# *.fbx
+# *.psd
+# *.tga
+# *.tif
+# *.tiff
+# *.wav
+# *.ogg
+# *.mp4
+# *.mov
